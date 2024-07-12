@@ -1,5 +1,4 @@
 .idea/
-.vscode/
 .venv*/
 venv*/
 __pycache__/
@@ -10,6 +9,7 @@ htmlcov/
 docs/_build/
 
 chroma_db
-.env
 .DS_Store
 response.json
+config.bat
+node_modules
